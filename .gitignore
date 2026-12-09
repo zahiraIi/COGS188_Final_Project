@@ -23,3 +23,4 @@ tensorboard/
 # Demo videos (commit only short clips deliberately with `git add -f`)
 demos/*.mp4
 demos/*.gif
+final_ppo_models.zip
