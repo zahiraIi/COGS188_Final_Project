@@ -119,7 +119,7 @@ results/
   final/lr_0.0003/     Model configs and training summaries
 tests/                 Unit tests (pytest)
 docs/                  Experiment design and build plan
-FinalProject_YourGroupNameHere.ipynb   Final report
+FinalProject_Ali_Rizvi_Omer.ipynb   Final report
 ```
 
 ## References

@@ -33,10 +33,10 @@
 - [x] Add code cells that use `src/analysis.py` helpers
 
 ### TODO — All
-- [ ] Fill **Discussion** (cell-15): interpretation, limitations, future work, ethics, conclusion
-- [ ] Write **Abstract** (cell-2) — last, once Results exist
-- [ ] Delete all `> Writing notes` blocks
-- [ ] Rename notebook from `YourGroupNameHere`
+- [x] Fill **Discussion** (cell-15): interpretation, limitations, future work, ethics, conclusion
+- [x] Write **Abstract** (cell-2) — last, once Results exist
+- [x] Delete all `> Writing notes` blocks
+- [x] Rename notebook from `YourGroupNameHere` (now `FinalProject_Ali_Rizvi_Omer.ipynb`)
 - [ ] Final review and submit
 
 ## Key findings
