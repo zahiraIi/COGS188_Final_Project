@@ -44,14 +44,19 @@ Route completion (%) on 50 held-out test scenarios:
 
 ## Demo Videos
 
-Top-down recordings of trained agents on test scenario 7. The best model (V-N, varied maps + noise training) vs the baseline (F-C, fixed maps + clean training), under clean and severe LiDAR noise:
+Top-down recordings of trained agents on test scenario 7. Best model (V-N) vs baseline (F-C), under clean and severe LiDAR noise:
 
-| | Clean LiDAR (L0) | Severe Noise (L3) |
-|---|---|---|
-| **V-N** (best) | [V-N_test7_L0.mp4](demos/V-N_test7_L0.mp4) | [V-N_test7_L3.mp4](demos/V-N_test7_L3.mp4) |
-| **F-C** (baseline) | [F-C_test7_L0.mp4](demos/F-C_test7_L0.mp4) | [F-C_test7_L3.mp4](demos/F-C_test7_L3.mp4) |
+**V-N (Varied + Noisy) — best model:**
 
-> To view: clone the repo and open the files, or download from GitHub. Additional demos in [`demos/`](demos/).
+| Clean LiDAR (L0) | Severe Noise (L3) |
+|---|---|
+| ![V-N L0](demos/V-N_test7_L0.gif) | ![V-N L3](demos/V-N_test7_L3.gif) |
+
+**F-C (Fixed + Clean) — baseline:**
+
+| Clean LiDAR (L0) | Severe Noise (L3) |
+|---|---|
+| ![F-C L0](demos/F-C_test7_L0.gif) | ![F-C L3](demos/F-C_test7_L3.gif) |
 
 ## Setup
 
