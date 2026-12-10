@@ -1,10 +1,10 @@
 {
     "condition": "V-N",
     "seed": 123,
-    "requested_timesteps": 1000000,
-    "actual_timesteps": 1015808,
-    "steps_this_session": 1015808,
-    "elapsed_seconds": 2634.903587149456,
-    "steps_per_second": 385.51998826603807,
+    "requested_timesteps": 3000000,
+    "actual_timesteps": 3014656,
+    "steps_this_session": 3014656,
+    "elapsed_seconds": 13321.17662539301,
+    "steps_per_second": 226.3055347718625,
     "device": "cpu"
 }

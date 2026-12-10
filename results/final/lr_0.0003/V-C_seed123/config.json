@@ -1,11 +1,11 @@
 {
     "condition": "V-C",
     "seed": 123,
-    "timesteps": 1000000,
+    "timesteps": 3000000,
     "lr": 0.0003,
     "n_envs": 8,
     "device": "cpu",
-    "checkpoint_freq": 250000,
+    "checkpoint_freq": 500000,
     "output_dir": "results/final/lr_0.0003",
     "resume": null,
     "split": "train_varied",
@@ -17,6 +17,6 @@
     "gamma": 0.99,
     "gae_lambda": 0.95,
     "learning_rate": 0.0003,
-    "torch_version": "2.14.1+cu126",
+    "torch_version": "2.15.0+cu132",
     "starting_timesteps": 0
 }

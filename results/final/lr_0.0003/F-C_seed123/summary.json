@@ -1,10 +1,10 @@
 {
     "condition": "F-C",
     "seed": 123,
-    "requested_timesteps": 1000000,
-    "actual_timesteps": 1015808,
-    "steps_this_session": 1015808,
-    "elapsed_seconds": 2543.9937921613455,
-    "steps_per_second": 399.2965718430398,
+    "requested_timesteps": 3000000,
+    "actual_timesteps": 3014656,
+    "steps_this_session": 3014656,
+    "elapsed_seconds": 12875.652299842011,
+    "steps_per_second": 234.13617654439076,
     "device": "cpu"
 }
