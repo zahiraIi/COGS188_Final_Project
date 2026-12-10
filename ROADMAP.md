@@ -17,20 +17,20 @@
 - [x] Best-checkpoint selection (1.5M–2.5M steps; 3M models collapsed)
 - [x] Notebook: Background, Problem Statement (Zahir)
 - [x] Notebook: Data, Proposed Solution (Yasir, updated by Zahir)
-- [x] Full evaluation running: 8 models × 4 noise levels × 50 test scenarios
+- [x] Full evaluation: 8 models × 4 noise levels × 50 test scenarios (`results/eval_results.csv`, 1,600 rows)
 
 ### TODO — Muhammad (Dubai)
-- [ ] Download `results/eval_results.csv` from vast.ai
-- [ ] Download `models_best.tar.gz` from vast.ai, extract best_model.zip files
-- [ ] Fill **Evaluation Metrics** (cell-7) — define all metrics, explain bootstrap test
-- [ ] Fill **Results** (cells 8–14) — load CSV, produce tables and figures
-  - [ ] Environment and setup check
-  - [ ] Model selection: LR sweep
-  - [ ] Learning curves (or checkpoint progression showing collapse)
-  - [ ] RQ1: map diversity on clean held-out maps
-  - [ ] RQ2 and RQ3: robustness to LiDAR noise
-  - [ ] Failure examples
-- [ ] Add code cells that use `src/analysis.py` helpers
+- [x] Download `results/eval_results.csv` from vast.ai (already in repo)
+- [ ] Download `models_best.tar.gz` from vast.ai, extract best_model.zip files (not needed for the report; only for re-running eval or recording videos)
+- [x] Fill **Evaluation Metrics** (cell-7) — define all metrics, explain bootstrap test
+- [x] Fill **Results** (cells 8–14) — load CSV, produce tables and figures
+  - [x] Environment and setup check
+  - [x] Model selection: LR sweep
+  - [x] Learning curves (or checkpoint progression showing collapse)
+  - [x] RQ1: map diversity on clean held-out maps
+  - [x] RQ2 and RQ3: robustness to LiDAR noise
+  - [x] Failure examples
+- [x] Add code cells that use `src/analysis.py` helpers
 
 ### TODO — All
 - [ ] Fill **Discussion** (cell-15): interpretation, limitations, future work, ethics, conclusion
@@ -41,17 +41,22 @@
 
 ## Key findings
 
-| Condition | Avg Route Completion (L0) |
-|---|---|
-| F-C (Fixed, Clean) | ~37% |
-| F-N (Fixed, Noisy) | ~42% |
-| V-C (Varied, Clean) | ~47% |
-| V-N (Varied, Noisy) | ~48% |
+Final evaluation (50 test maps, mean route completion; see RESULTS_SUMMARY.md):
+
+| Condition | L0 | L3 |
+|---|---|---|
+| F-C (Fixed, Clean) | 31.7% | 28.8% |
+| F-N (Fixed, Noisy) | 31.9% | 28.6% |
+| V-C (Varied, Clean) | 35.2% | 33.0% |
+| V-N (Varied, Noisy) | 35.6% | 32.1% |
 
 - **V-N is best** — noise-augmented training on diverse maps generalizes best
 - **Policy collapse after ~1.5M steps** — PPO instability, best-checkpoint selection needed
 - **No model achieves reliable arrival** — route completion is the primary metric
 - Environment is genuinely hard: `accident_prob=0.8` with dense traffic
+- H1 (varied > fixed) supported in the pooled test at every noise level; the planned V-C − F-C contrast at L0 alone is borderline (p = 0.059)
+- H2 (noise training improves robustness) not supported; H3 (V-N > F-C) supported but driven by map diversity
+- Open question: `results/final/lr_0.0003/V-C_seed42/summary.json` records a 1M-step run, but its best checkpoint is listed at 2.5M; check the vast.ai logs
 
 ## Report sections
 
